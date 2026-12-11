@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SportTrack HR</string>
+    <string name="nav_dashboard">Beranda</string>
+    <string name="nav_map">Peta</string>
+    <string name="nav_stats">Statistik</string>
+    <string name="nav_history">Riwayat</string>
+    <string name="nav_goals">Target</string>
+    <string name="nav_settings">Pengaturan</string>
+    <string name="action_start_run">Mulai Lari</string>
+    <string name="action_start_cycle">Mulai Bersepeda</string>
+    <string name="action_pause">Jeda</string>
+    <string name="action_resume">Lanjut</string>
+    <string name="action_stop_save">Selesai &amp; Simpan</string>
+    <string name="action_discard">Buang</string>
+    <string name="ble_status_disconnected">Huawei Band 11 belum terhubung</string>
+    <string name="ble_status_scanning">Mencari perangkat BLE HR…</string>
+    <string name="ble_status_connecting">Menghubungkan ke perangkat…</string>
+    <string name="ble_status_connected">Terhubung (Standar BLE HRS 0x180D)</string>
+    <string name="ble_status_reconnecting">Koneksi terputus, menyambungkan ulang…</string>
+    <string name="ble_status_incompatible">Perangkat tidak mengekspos Bluetooth Heart Rate Service standar (0x180D)</string>
+    <string name="gps_waiting">Mencari sinyal GPS…</string>
+    <string name="gps_unavailable">GPS tidak aktif atau izin lokasi ditolak</string>
+    <string name="notification_channel_tracking_name">Pelacakan Olahraga GPS &amp; HR</string>
+    <string name="notification_channel_goals_name">Pencapaian Target Olahraga</string>
+</resources>

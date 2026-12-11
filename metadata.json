@@ -1,0 +1,8 @@
+{
+  "name": "SportTrack HR",
+  "description": "Aplikasi pelacak lari dan bersepeda dengan GPS real-time, peta offline-first, Room Database, dan integrasi detak jantung BLE Huawei Band 11.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
